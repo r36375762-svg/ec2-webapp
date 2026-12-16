@@ -1,4 +1,4 @@
-name: Deploy webapp Website to EC2
+name: Deploy webapp
 on: push
 
 jobs:
